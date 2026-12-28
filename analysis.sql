@@ -1,6 +1,6 @@
 # Sales Analyses
 
-##1 How does revenye change by year and month?
+##1 How does revenue change by year and month?
 WITH monthly_revenue AS (
   SELECT DATE_TRUNC(DATE(timestamp),MONTH) AS month,
   SUM(CASE WHEN refund_flag = 0 THEN gross_revenue ELSE 0 END) AS revenue_after_refunds
